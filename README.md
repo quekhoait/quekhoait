@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:7A2E0E,100:FF7A1A&height=130&section=header&animation=fadeIn" width="100%" alt="Header" />
 
-<img align="left" width="300" src="https://res.cloudinary.com/ds11ggie4/image/upload/v1791379846/DSC_3837-2-removebg-preview_weobuh.png" alt="Huỳnh Văn Quế Khoa" />
+<img align="left" width="280" src="https://res.cloudinary.com/ds11ggie4/image/upload/v1793160163/DSC_3837-2_hk1quz_cropped-removebg-preview_jrcv8f.png" alt="Huỳnh Văn Quế Khoa" />
 
 <div align="left">
 
 <br/>
 
-<img src="https://res.cloudinary.com/ds11ggie4/image/upload/v1793160163/DSC_3837-2_hk1quz_cropped-removebg-preview_jrcv8f.png" width="500" alt="Huỳnh Văn Quế Khoa" />
+# Huỳnh Văn Quế Khoa
 
 ### 🟠 Full-stack Developer
 
@@ -30,7 +30,6 @@
 
 <br clear="all"/>
 
-<br/>
 
 <!-- ============ ABOUT ME ============ -->
 
