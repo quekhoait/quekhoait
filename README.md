@@ -2,33 +2,29 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:7A2E0E,100:FF7A1A&height=130&section=header&animation=fadeIn" width="100%" alt="Header" />
 
-<img align="left" width="280" src="https://res.cloudinary.com/ds11ggie4/image/upload/v1793160163/DSC_3837-2_hk1quz_cropped-removebg-preview_jrcv8f.png" alt="Huỳnh Văn Quế Khoa" />
+<table border="0">
+  <tr>
+    <td width="300" align="center" valign="middle">
+      <img width="280" src="https://res.cloudinary.com/ds11ggie4/image/upload/v1793160163/DSC_3837-2_hk1quz_cropped-removebg-preview_jrcv8f.png" alt="Huỳnh Văn Quế Khoa" />
+    </td>
+    <td align="left" valign="middle">
+      <h2>Huỳnh Văn Quế Khoa</h2>
+      <h3>🟠 Full-stack Developer</h3>
+      <a href="https://github.com/quekhoait">
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF7A1A&vCenter=true&width=460&height=36&lines=Python+%C2%B7+JavaScript+%C2%B7+React;Clean+APIs.+Scalable+systems.;Building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
+      </a>
+      <br/>
+      <img src="https://img.shields.io/badge/OPEN%20TO-INTERNSHIPS%20%26%20COLLAB-FF7A1A?style=for-the-badge&labelColor=0D0D0D" alt="Open to internships" />
+      <img src="https://img.shields.io/github/followers/quekhoait?style=for-the-badge&color=FF7A1A&labelColor=0D0D0D&label=Followers" alt="Followers" />
+      <img src="https://hits.sh/github.com/quekhoait.svg?style=for-the-badge&label=Views&color=FF7A1A&labelColor=0D0D0D" alt="Profile views" />
+      <br/><br/>
+      <div align="center">
+        <img src="https://res.cloudinary.com/ds11ggie4/image/upload/v1791346257/events/speakers/61158a28d2cb4d05887f65175a7026bf.png" width="180" alt="Fox" />
+      </div>
+    </td>
+  </tr>
+</table>
 
-<div align="left">
-
-<br/>
-
-# Huỳnh Văn Quế Khoa
-
-### 🟠 Full-stack Developer
-
-<a href="https://github.com/quekhoait">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=FF7A1A&vCenter=true&width=460&height=36&lines=Python+%C2%B7+JavaScript+%C2%B7+React;Clean+APIs.+Scalable+systems.;Building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/OPEN%20TO-INTERNSHIPS%20%26%20COLLAB-FF7A1A?style=for-the-badge&labelColor=0D0D0D" alt="Open to internships" />
-<img src="https://img.shields.io/github/followers/quekhoait?style=for-the-badge&color=FF7A1A&labelColor=0D0D0D&label=Followers" alt="Followers" />
-<img src="https://hits.sh/github.com/quekhoait.svg?style=for-the-badge&label=Views&color=FF7A1A&labelColor=0D0D0D" alt="Profile views" />
-
-<div align="center">
-  <img src="https://res.cloudinary.com/ds11ggie4/image/upload/v1791346257/events/speakers/61158a28d2cb4d05887f65175a7026bf.png" width="200" alt="Fox" />
-</div>
-
-</div>
-
-<br clear="all"/>
 
 
 <!-- ============ ABOUT ME ============ -->
